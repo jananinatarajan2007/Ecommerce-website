@@ -1,0 +1,235 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+     font-family: "Poppins", sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin: 10px;
+    padding: 5px;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(6, 5, 5, 0.23) 0px 6px 6px;
+    
+
+}
+.navbar-links{
+    display: flex;
+    padding: 5px ;
+    column-gap: 10px;
+    
+}
+.navbar-links a{
+    text-decoration: none;
+    color: rgb(0, 6, 3);
+}
+.navbar-links a:hover{
+    text-decoration: underline;
+    color: rgb(6, 6, 6);
+}
+.navbar-menu-toggle{
+    display: none;
+
+}
+@media screen and (max-width:700px) {
+    .navbar-menu-toggle{
+        display: block;
+    }
+    .navbar-links{
+        display: none;
+    }
+    
+}
+.side-navbar{
+    width: 50%;
+    height: 70%;
+    color: white;
+    background-color: rgb(2, 2, 2);
+    top: 0;
+    left: -60%;
+    position: fixed;
+    padding: 20px;
+    transition: 1s;
+
+    
+}
+.side-navbar-links{
+    margin-bottom: 30px;
+}
+.side-navbar-links a{
+    text-decoration: none;
+    color: white;
+}
+.side-navbar-links a:hover{
+    text-decoration: underline;
+    color: white
+
+}
+.header{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px;
+}
+.header-button{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: white;
+    background-color: rgb(2, 2, 2);
+}
+.service{
+    padding: 20px;
+}
+.service-container-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+
+}
+@media screen and (max-width:700px) {
+    .service-container-1{
+        display: none;
+    }
+}
+.service-container-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    
+
+}
+.service-container-2 div{
+    background-color: #f2f4f7;
+    padding: 10px;
+    border-radius: 5px;
+}
+@media screen and (max-width:700px) {
+    .service-container-2{
+        flex-direction: column;
+    }
+}
+.new-arrival{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+.new-arrival-container{
+    position:relative;
+    flex-basis: 20%;
+
+
+}
+.new-arrival img{
+    width: 250px;
+    height: 400px;
+}
+.new-arrival button{
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    margin-top: 10px;
+     color: white;
+    background-color:black;
+    opacity: 0.9;
+    position:absolute ;
+    top: 50%;
+    left:23%;
+    border-radius: 5px;
+
+
+}
+.women{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+.women-collection{
+    position:relative;
+    flex-basis: 20%;
+
+
+}
+.women img{
+    width: 250px;
+    height: 400px;
+}
+.women button{
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    margin-top: 10px;
+     color: white;
+    background-color:black;
+    opacity: 0.9;
+    position:absolute ;
+    top: 50%;
+    left:23%;
+    border-radius: 5px;
+
+
+}
+.footer{
+    margin-top: 10px;
+    padding: 40px;
+    color: #f2f4f7;
+    background-color:  rgb(2, 37, 20);
+    border-radius: 10px;
+}
+.product-section{
+    margin-top: 20px;
+
+}
+.product-search{
+    width: 95%;
+    border: solid black 2px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+}
+.product-search input{
+    border: none;
+    background-color: transparent;
+    width: 95%;
+}
+.product-search input:focus{
+    outline:none;
+}
+.products{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 per row */
+    gap: 20px;
+    padding: 20px;
+}
+
+.product-box{
+    text-align: center;
+}
+
+.product-box img{
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+@media screen and (max-width:700px) {
+    .products{
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+}
+

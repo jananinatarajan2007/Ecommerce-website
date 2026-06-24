@@ -1,0 +1,28 @@
+<input type="text" onkeyup="check(event)">
+
+<div>
+    <h1>one</h1>
+    <h1>two</h1>
+    <h1>three</h1>
+    <h1>four</h1>
+    <h1>five</h1>
+</div>
+
+<script>
+    var container = document.querySelector("div")
+    var elements = container.querySelectorAll("h1") // FIXED
+
+    function check(event){
+        var enteredtext = event.target.value.toLowerCase()
+
+        for(var i = 0; i < elements.length; i++){
+            var text = elements[i].textContent.toLowerCase()
+
+            if(text.indexOf(enteredtext) < 0){
+                elements[i].style.display = "none"
+            } else {
+                elements[i].style.display = "block"
+            }
+        }
+    }
+</script>
